@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/search.css">
 <title>Rosslare Support – QXR Security</title>
 </head>
 <body>
@@ -35,10 +37,11 @@ a{color:#1A56C4;text-decoration:none}a:hover{color:#0F3A8A;text-decoration:under
 <p style="margin: 0; font-size: 14px; color: #B8C4D6"><a href="index.html" style="color: #B8C4D6">Support Hub</a>  ›  Rosslare</p>
 <h1 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em">Rosslare Support</h1>
 <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #D6DEEA; max-width: 720px">AxTrax software, installation guides, videos, manuals, licensing and field utilities for Rosslare controllers and readers.</p>
-<form id="rs-form" role="search" style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 720px; margin-top: 8px">
+<form id="rs-form" role="search" style="position: relative; display: flex; flex-wrap: wrap; gap: 8px; max-width: 720px; margin-top: 8px">
 <label for="rs-search" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search Rosslare support</label>
 <input id="rs-search" type="search" placeholder="Search the Rosslare knowledge base" style="flex: 1 1 320px; min-width: 0; height: 52px; padding: 0 16px; border-radius: 10px; border: 1px solid #3A4F6B; background: #FFFFFF; color: #0F1B2D; font-size: 16px; font-family: inherit; box-sizing: border-box">
 <button type="submit" style="height: 52px; padding: 0 24px; border-radius: 10px; border: 0; background: #1A56C4; color: #FFFFFF; font-size: 16px; font-weight: 600; font-family: inherit; cursor: pointer">Search</button>
+<div id="rs-suggest" aria-label="Matching Rosslare articles"></div>
 </form>
 <p style="margin: 0; font-size: 14px; color: #B8C4D6">Results open on the Rosslare support portal in a new tab. No login needed. <a href="https://support.rosslaresecurity.com/portal/en/kb/knowledge-base" target="_blank" rel="noopener" style="color: #FFFFFF; font-weight: 600">Browse the knowledge base</a></p>
 </div>
@@ -216,15 +219,15 @@ a{color:#1A56C4;text-decoration:none}a:hover{color:#0F3A8A;text-decoration:under
 <footer style="border-top: 1px solid #DCE2EA; background: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #4A5568">
 <span>QXR Security · Qumulex and Rosslare</span>
-<div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="index.html">Support Hub</a><a href="#">Qumulex support</a><a href="#">rosslaresecurity.com</a></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="index.html">Support Hub</a><a href="qumulex.html">Qumulex support</a><a href="https://rosslaresecurity.com/">rosslaresecurity.com</a></div>
 </div>
 </footer>
 
 </div>
+<script src="assets/search.js"></script>
 <script>
-document.getElementById('rs-form').addEventListener('submit',function(e){e.preventDefault();
-var q=document.getElementById('rs-search').value.trim();var b='https://support.rosslaresecurity.com/portal/en/kb/';
-window.open(q?b+'search/'+encodeURIComponent(q):b+'knowledge-base','_blank','noopener');});
+QXR.search({ form: 'rs-form', input: 'rs-search', box: 'rs-suggest', sources: [QXR.ROSSLARE],
+  footer: 'Press Enter to search the Rosslare portal', onSubmit: QXR.rosslareSearch });
 </script>
 </body>
 </html>
