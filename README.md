@@ -32,4 +32,4 @@ python scripts/build_rosslare_index.py
 
 ## Status
 
-Mockup. Links marked `#` and values in `[BRACKETS]` still need real targets.
+Mockup for testing and demo presentations only. GitHub Pages is a temporary location, not where the site or its files will be hosted. Links marked `#` and values in `[BRACKETS]` still need real targets.
