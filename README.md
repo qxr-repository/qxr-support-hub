@@ -3,11 +3,13 @@
 Mockup of a combined support landing page for **Qumulex** and **Rosslare** (QXR Security), meant to replace axtraxng.com with one official hub.
 
 - `index.html` – Support Hub: product cards, AxTraxNG end-of-life info, popular articles, downloads, tools, contact.
-- `rosslare.html` – Rosslare section: AxTraxPro / AxTraxNG, installation guides, videos, manuals, utilities, licensing.
+- `qumulex.html` – Qumulex support: QuickStart guides, planning/IT, KB categories (live article counts), common troubleshooting, resources, contact.
+- `rosslare.html` – Rosslare support: AxTraxPro / AxTraxNG, installation guides, videos, manuals, utilities, licensing.
+- `assets/search.js`, `assets/search.css` – shared type-ahead search used by all three pages.
 
 ## Search
 
-The hub search shows results as you type from **both** knowledge bases:
+The hub search shows results as you type from **both** knowledge bases; the Qumulex and Rosslare pages search only their own:
 
 | Source | Articles | Index file |
 |---|---|---|
