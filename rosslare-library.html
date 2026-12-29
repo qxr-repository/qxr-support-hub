@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosslare Document Library – QXR Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F7FA;font-family:Inter,system-ui,sans-serif;color:#0F1B2D}
+a{color:#1A56C4;text-decoration:none}a:hover{color:#0F3A8A;text-decoration:underline}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:8px;font-weight:600;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;background:#fff;border:1px solid #DCE2EA;color:#0F1B2D;font-size:14px;font-weight:600}
+.chip span{font-size:12px;color:#4A5568;font-weight:500}
+.chip:hover{border-color:#B4232C;text-decoration:none;color:#0F1B2D}
+.grp{background:#fff;border:1px solid #DCE2EA;border-radius:12px;padding:8px 24px 16px;scroll-margin-top:16px}
+.grp.legacy{background:#F0F2F5}
+.grp h2{margin:16px 0 8px;font-size:20px;font-weight:700}
+.grp h2 .n{font-size:13px;font-weight:600;color:#3B4A60;background:#E8EBF0;padding:2px 8px;border-radius:999px;vertical-align:middle}
+.gnote{margin:0 0 8px;font-size:14px;color:#3B4A60}
+.docs{margin:0;padding:0;list-style:none;columns:2 420px;column-gap:32px}
+.docs li{break-inside:avoid;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:9px 0;border-top:1px solid #EDF0F4;font-size:15px;font-weight:600}
+.meta{font-size:13px;font-weight:400;color:#4A5568;white-space:nowrap}
+.hidden{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<header style="background:#0F1B2D;color:#fff">
+<div class="wrap" style="padding-top:16px;padding-bottom:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="index.html" style="display:flex;align-items:center;gap:12px;color:#fff">
+<span style="width:36px;height:36px;border-radius:8px;background:#fff;color:#0F1B2D;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px">QXR</span>
+<span style="font-weight:600;font-size:17px">QXR Security Support</span></a>
+<nav aria-label="Library" style="display:flex;flex-wrap:wrap;gap:22px;font-size:15px">
+<a href="rosslare.html" style="color:#D6DEEA">Rosslare support</a>
+<a href="rosslare.html#contact" class="btn" style="background:#fff;color:#0F1B2D">Contact support</a>
+</nav>
+</div>
+</header>
+<section style="background:#13233A;color:#fff;border-top:4px solid #B4232C">
+<div class="wrap" style="padding-top:40px;padding-bottom:44px;display:flex;flex-direction:column;gap:14px">
+<p style="margin:0;font-size:14px;color:#B8C4D6"><a href="index.html" style="color:#B8C4D6">Support Hub</a>  ›  <a href="rosslare.html" style="color:#B8C4D6">Rosslare</a>  ›  Document library</p>
+<h1 style="margin:0;font-size:40px;line-height:1.1;font-weight:700;letter-spacing:-.02em">Rosslare Document Library</h1>
+<p style="margin:0;font-size:17px;line-height:1.55;color:#D6DEEA;max-width:780px">Manuals, guides, utilities and certificates carried over from the old Rosslare support site, sorted by product type. Most of these documents are several years old and may not match current firmware or product versions. For newer answers, search the <a href="https://support.rosslaresecurity.com/portal/en/kb/knowledge-base" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Rosslare knowledge base</a>.</p>
+<div style="max-width:560px;margin-top:6px">
+<label for="lib-filter" class="sr-only">Filter documents</label>
+<input id="lib-filter" type="search" placeholder="Filter by model or title, e.g. AY-K35, EX-16, wiring" autocomplete="off" style="width:100%;height:50px;padding:0 16px;border-radius:10px;border:1px solid #3A4F6B;background:#fff;color:#0F1B2D;font-size:16px;font-family:inherit;box-sizing:border-box">
+<p id="lib-count" aria-live="polite" style="margin:8px 0 0;font-size:14px;color:#B8C4D6">237 documents</p>
+</div>
+</div>
+</section>
+<main class="wrap" style="padding-top:28px;padding-bottom:64px;display:flex;flex-direction:column;gap:20px">
+<nav aria-label="Document types" class="chips">
+<a class="chip" href="#panels">Access control panels <span>17</span></a>
+<a class="chip" href="#expansion">Expansion, I/O and network modules <span>24</span></a>
+<a class="chip" href="#standalone">Standalone controllers and keypads <span>20</span></a>
+<a class="chip" href="#readers">Proximity and smart card readers <span>36</span></a>
+<a class="chip" href="#ble">Bluetooth readers and mobile apps <span>5</span></a>
+<a class="chip" href="#uhf">UHF long-range readers <span>11</span></a>
+<a class="chip" href="#bio">Biometric readers <span>10</span></a>
+<a class="chip" href="#desktop">Desktop readers and enrollment tools <span>13</span></a>
+<a class="chip" href="#power">Power supplies and locks <span>6</span></a>
+<a class="chip" href="#credentials">Credentials and catalogs <span>4</span></a>
+<a class="chip" href="#axtraxpro">AxTraxPro documentation <span>21</span></a>
+<a class="chip" href="#utilities">Software, utilities and drivers <span>6</span></a>
+<a class="chip" href="#prereq">Windows and SQL prerequisites <span>4</span></a>
+<a class="chip" href="#notes">Technical notes and bulletins <span>3</span></a>
+<a class="chip" href="#certs">Certifications and warranty <span>15</span></a>
+<a class="chip" href="#axtraxng">AxTraxNG <span>42</span></a>
+</nav>
+<p id="lib-none" class="hidden" style="margin:0;font-size:15px;color:#3B4A60">No documents match. Try a shorter model number, or search the <a href="https://support.rosslaresecurity.com/portal/en/kb/knowledge-base" target="_blank" rel="noopener">Rosslare knowledge base</a>.</p>
+<section id="panels" class="grp">
+<h2>Access control panels <span class="n">17</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/free/AC_825_wiring.pdf">AC 825 wiring</a><span class="meta">PDF · 120 KB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AC-115_Hardware_Installation_and_Programming_Manual_v03_-_161213_-_English.pdf">AC-115 Hardware Installation and Programming Manual v03 – 161213</a><span class="meta">PDF · 1.2 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AC-215_Installation_Manual_v01_-_071012_-_English.pdf">AC-215 Installation Manual v01 – 071012</a><span class="meta">PDF · 1.9 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AC-215IP_Hardware_Installation_Manual_070113.pdf">AC-215IP Hardware Installation Manual 070113</a><span class="meta">PDF · 3.5 MB · 2015</span></li>
+<li data-m="ac-215x-b"><a href="https://axtraxng.com/support/Manuals/AC-215x-B.pdf">AC-215x-B</a><span class="meta">PDF · 1.8 MB · 2018</span></li>
+<li data-m="ac-225x"><a href="https://axtraxng.com/support/Manuals/AC-225x_Hardware_Installation_Manual_v03_-_200213_-_English.pdf">AC-225x Hardware Installation Manual v03 – 200213</a><span class="meta">PDF · 2.2 MB · 2015</span></li>
+<li data-m="ac-225x-b"><a href="https://axtraxng.com/support/Manuals/AC-225x-B.pdf">AC-225x-B</a><span class="meta">PDF · 1.8 MB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AC-425_Hardware_Installation_and_User_Manual_v01_-_211111_-_English.pdf">AC-425 Hardware Installation and User Manual v01 – 211111</a><span class="meta">PDF · 2.0 MB · 2015</span></li>
+<li data-m="ac-425x-b"><a href="https://axtraxng.com/support/Manuals/AC-425x-B.pdf">AC-425x-B</a><span class="meta">PDF · 1.5 MB · 2022</span></li>
+<li><a href="https://axtraxng.com/support/AC-825IP/AC-825%20SD%20card%20replacement.pdf">AC-825 SD card replacement</a><span class="meta">PDF · 250 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AC-825IP_Manual.pdf">AC-825IP Manual</a><span class="meta">PDF · 2.3 MB · 2022</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Dipswith%20Settings.pdf">Dipswith Settings</a><span class="meta">PDF · 220 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/free/Installation_Hardware.pdf">Installation Hardware</a><span class="meta">PDF · 370 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/free/Installation_wiring.pdf">Installation wiring</a><span class="meta">PDF · 130 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/Turnkey_Kit_Quick_Guide_Initial_Connection_021116.pdf">Turnkey Kit Quick Guide Initial Connection 021116</a><span class="meta">PDF · 250 KB · 2016</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/Turnkey_Kit_Quick_Guide_Network_071116.pdf">Turnkey Kit Quick Guide Network 071116</a><span class="meta">PDF · 570 KB · 2016</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Wiring%20Diagram.pdf">Wiring Diagram</a><span class="meta">PDF · 210 KB · 2018</span></li>
+</ul>
+</section>
+<section id="expansion" class="grp">
+<h2>Expansion, I/O and network modules <span class="n">24</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/AS-IP01/AS-IP01.zip">AS-IP01</a><span class="meta">ZIP · 3.0 MB · 2017</span></li>
+<li><a href="https://axtraxng.com/support/MD-N32/AS-IP01%20SetUp%20v0.00.09.00.zip">AS-IP01 SetUp v0.00.09.00</a><span class="meta">ZIP · 200 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/D-805.pdf">D-805</a><span class="meta">PDF · 180 KB · 2017</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/EX-01_EX-02_Installation_Manual_v00_-_030313_-_English.pdf">EX-01 EX-02 Installation Manual v00 – 030313</a><span class="meta">PDF · 150 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/EX-06_EX-16_Installation_Manual_v01_-_161111_-_English.pdf">EX-06 EX-16 Installation Manual v01 – 161111</a><span class="meta">PDF · 340 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/EX-07_EX-17_Installation_Manual_v01_-_161111_-_English.pdf">EX-07 EX-17 Installation Manual v01 – 161111</a><span class="meta">PDF · 330 KB · 2015</span></li>
+<li data-m="ex-x04"><a href="https://axtraxng.com/support/Manuals/EX-x04_x22_Installation_Manual_v02_-_060513_-_English.pdf">EX-x04 x22 Installation Manual v02 – 060513</a><span class="meta">PDF · 210 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-08B_Hardware_Installation_and_User_Manual_v02_-_090414_-_English.pdf">MD-08B Hardware Installation and User Manual v02 – 090414</a><span class="meta">PDF · 250 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-25TB%20Installation%20Manual%20V2020_09_08.pdf">MD-25TB Installation Manual V2020 09 08</a><span class="meta">PDF · 340 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-81%20Hardware%20Installation%20Manual%20v00%20-%20300316%20-%20English.pdf">MD-81 Hardware Installation Manual v00 – 300316</a><span class="meta">PDF · 280 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-D02_Installation_Manual_v02_-_200514_-_English.pdf">MD-D02 Installation Manual v02 – 200514</a><span class="meta">PDF · 610 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-D02B%20Installation%20Manual%20v00%20-%20020718%20-%20English.pdf">MD-D02B Installation Manual v00 – 020718</a><span class="meta">PDF · 510 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-D04_Installation_Manual_v00_-_090113_-_English.pdf">MD-D04 Installation Manual v00 – 090113</a><span class="meta">PDF · 620 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-D04B%20Installation%20Manual%20v00%20-%20020718%20-%20English.pdf">MD-D04B Installation Manual v00 – 020718</a><span class="meta">PDF · 510 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-IO84_Installation_Guide_v2.0_021007.pdf">MD-IO84 Installation Guide v2.0 021007</a><span class="meta">PDF · 770 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-IO84B%20Installation%20Manual%20v00%20-%20020718%20-%20English.pdf">MD-IO84B Installation Manual v00 – 020718</a><span class="meta">PDF · 470 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-N32_Installation_and_Operation_Manual_v02_-_050514_-_English.pdf">MD-N32 Installation and Operation Manual v02 – 050514</a><span class="meta">PDF · 680 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-N33_Manual_301105.pdf">MD-N33 Manual 301105</a><span class="meta">PDF · 130 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-W11_Installation_Manual_v01_-_080114_-_English.pdf">MD-W11 Installation Manual v01 – 080114</a><span class="meta">PDF · 840 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/ME-0515M%20Installation%20Manual%20V2020_09_08.pdf">ME-0515M Installation Manual V2020 09 08</a><span class="meta">PDF · 270 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/ME-1515.pdf">ME-1515</a><span class="meta">PDF · 400 KB · 2022</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/RSDP-805%20Installation%20Manual%20v00%20-%20010316%20-%20English.pdf">RSDP-805 Installation Manual v00 – 010316</a><span class="meta">PDF · 890 KB · 2016</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/Technical%20Note%20Firmware%20update%20procedure%20for%20x-805%20expansion%20units%20V2020_12_10.pdf">Technical Note Firmware update procedure for x-805 expansion units V2020 12 10</a><span class="meta">PDF · 1.6 MB · 2021</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/Technical%20Note%20MD-N32%20version%201.2.4%20lost%20communcaition%20Techniacl%20note_11_06_2019.pdf">Technical Note MD-N32 version 1.2.4 lost communcaition Techniacl note 11 06 2019</a><span class="meta">PDF · 490 KB · 2021</span></li>
+</ul>
+</section>
+<section id="standalone" class="grp">
+<h2>Standalone controllers and keypads <span class="n">20</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/Manuals/AC-F_G4x_Family_Installation_and_Programming_Manual_v03_-_050814_-_English.pdf">AC-F G4x Family Installation and Programming Manual v03 – 050814</a><span class="meta">PDF · 1.2 MB · 2015</span></li>
+<li data-m="ac-q4x"><a href="https://axtraxng.com/support/Manuals/AC-Q4x_Family_Installation_and_Programming_Manual_v06_-_011014_-_English.pdf">AC-Q4x Family Installation and Programming Manual v06 – 011014</a><span class="meta">PDF · 1.4 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AC-S_T43_Family_Installation_and_Programming_Manual_v01_-_230513_-_English.pdf">AC-S T43 Family Installation and Programming Manual v01 – 230513</a><span class="meta">PDF · 1.2 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/AS-B01/AS-B01_V2.zip">AS-B01 V2</a><span class="meta">ZIP · 8.2 MB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AYC-B7661_Installation_Manual_v02_-_261113_-_English.pdf">AYC-B7661 Installation Manual v02 – 261113</a><span class="meta">PDF · 900 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AYC-E60%20Installation%20and%20Programming%20Manual%2004122023.pdf">AYC-E60 Installation and Programming Manual 04122023</a><span class="meta">PDF · 870 KB · 2023</span></li>
+<li data-m="ayc-ex5"><a href="https://axtraxng.com/support/Manuals/AYC-Ex5_T65_Family_Installation_and_Programming_Manual_v05_-_130813_-_English.pdf">AYC-Ex5 T65 Family Installation and Programming Manual v05 – 130813</a><span class="meta">PDF · 1.1 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AYC-F_G_M60.pdf">AYC-F G M60</a><span class="meta">PDF · 920 KB · 2023</span></li>
+<li data-m="ayc-fgx4"><a href="https://axtraxng.com/support/Manuals/AYC-FGx4_Family_Manual_310810.pdf">AYC-FGx4 Family Manual 310810</a><span class="meta">PDF · 810 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AYC-Q60.pdf">AYC-Q60</a><span class="meta">PDF · 910 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AYC-Q65_Installation_and_Programming_Manual_v01_-_110814_-_English.pdf">AYC-Q65 Installation and Programming Manual v01 – 110814</a><span class="meta">PDF · 1.0 MB · 2015</span></li>
+<li data-m="ayc-qx4"><a href="https://axtraxng.com/support/Manuals/AYC-Qx4_Family_Manual_200510.pdf">AYC-Qx4 Family Manual 200510</a><span class="meta">PDF · 620 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AYC-W6500_Installation_and_Programming_Manual_v04_-_261113_-_English.pdf">AYC-W6500 Installation and Programming Manual v04 – 261113</a><span class="meta">PDF · 1.2 MB · 2015</span></li>
+<li data-m="ayc-x6355"><a href="https://axtraxng.com/support/Manuals/AYC-x6355.pdf">AYC-x6355</a><span class="meta">PDF · 1.7 MB · 2025</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/CP-R20U_Hardware_and_Software_User_Manual_v01_-_300114_-_English.pdf">CP-R20U Hardware and Software User Manual v01 – 300114</a><span class="meta">PDF · 1.1 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/CP-R25_Hardware_and_AS-B01_Software_Manual_v03_-_250913_-_English.pdf">CP-R25 Hardware and AS-B01 Software Manual v03 – 250913</a><span class="meta">PDF · 1.2 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/CP-R26_Hardware_and_AS-B01_Software_Manual_v02_-_250913_-_English.pdf">CP-R26 Hardware and AS-B01 Software Manual v02 – 250913</a><span class="meta">PDF · 1.5 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/CPR-27/CP-R27.zip">CP-R27</a><span class="meta">ZIP · 70 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Programing%20a%20Stand%20Alone%20Reader.pdf">Programing a Stand Alone Reader</a><span class="meta">PDF · 270 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/free/Standalone_Quick_Guide.pdf">Standalone Quick Guide</a><span class="meta">PDF · 720 KB · 2015</span></li>
+</ul>
+</section>
+<section id="readers" class="grp">
+<h2>Proximity and smart card readers <span class="n">36</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/Manuals/AY-CR_DR_11W_12W_Installation_Manual_v02_-_110814_-_English.pdf">AY-CR DR 11W 12W Installation Manual v02 – 110814</a><span class="meta">PDF · 180 KB · 2015</span></li>
+<li data-m="ay-dx9m"><a href="https://axtraxng.com/support/Manuals/AY-Dx9M_Installation_and_Programming_Manual_v02_-_120814_-_English.pdf">AY-Dx9M Installation and Programming Manual v02 – 120814</a><span class="meta">PDF · 380 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-F66_Installation_and_Programming_Manual_v02_-_050814_-_English.pdf">AY-F66 Installation and Programming Manual v02 – 050814</a><span class="meta">PDF · 580 KB · 2015</span></li>
+<li data-m="ay-gh62x0"><a href="https://axtraxng.com/support/Manuals/AY-GH62x0%20O2S%20Installation%20and%20User%20Manual.pdf">AY-GH62x0 O2S Installation and User Manual</a><span class="meta">PDF · 620 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-K20C_Installation_Manual_191008.pdf">AY-K20C Installation Manual 191008</a><span class="meta">PDF · 120 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/AY-K35_V3_FW.zip">AY-K35 V3 FW</a><span class="meta">ZIP · 90 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-L23%20SA-23%20Installation%20Manual%20v04%20-%20170316%20-%20English.pdf">AY-L23 SA-23 Installation Manual v04 – 170316</a><span class="meta">PDF · 460 KB · 2017</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-M26_Installation_and_Configuration_Manual_v03_-_130814_-_English.pdf">AY-M26 Installation and Configuration Manual v03 – 130814</a><span class="meta">PDF · 980 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-Q12_Installation_Manual_120509.pdf">AY-Q12 Installation Manual 120509</a><span class="meta">PDF · 80 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-Q14_Series_Prox_Reader_II_140506.pdf">AY-Q14 Series Prox Reader II 140506</a><span class="meta">PDF · 450 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-Q64_Installation_and_Programming_Manual_v01_-_251212_-_English.pdf">AY-Q64 Installation and Programming Manual v01 – 251212</a><span class="meta">PDF · 1.8 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-Q65_Installation_and_Programming_Manual_v00_-_250612_-_English.pdf">AY-Q65 Installation and Programming Manual v00 – 250612</a><span class="meta">PDF · 1.6 MB · 2015</span></li>
+<li data-m="ay-q6x50"><a href="https://axtraxng.com/support/Manuals/AY-Q6x50_Installation_and_Programming_Manual_v02_-_240814_-_English.pdf">AY-Q6x50 Installation and Programming Manual v02 – 240814</a><span class="meta">PDF · 620 KB · 2015</span></li>
+<li data-m="ay-q6x60"><a href="https://axtraxng.com/support/Manuals/AY-Q6x60_Installation_and_Programming_Manual_v05_-_240814_-_English.pdf">AY-Q6x60 Installation and Programming Manual v05 – 240814</a><span class="meta">PDF · 670 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-R12_Installation_Manual_v02_-_110814_-_English.pdf">AY-R12 Installation Manual v02 – 110814</a><span class="meta">PDF · 360 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-R6255%20Installation%20and%20User%20Manual%20140517.pdf">AY-R6255 Installation and User Manual 140517</a><span class="meta">PDF · 260 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-V12B_Installation_Manual_v03_-_180814_-_English.pdf">AY-V12B Installation Manual v03 – 180814</a><span class="meta">PDF · 380 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-V64_Installation_and_Programming_Manual_v01_-_150212_-_English.pdf">AY-V64 Installation and Programming Manual v01 – 150212</a><span class="meta">PDF · 560 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-V64B_Installation_and_Programming_Manual_v02_-_120814_-_English.pdf">AY-V64B Installation and Programming Manual v02 – 120814</a><span class="meta">PDF · 510 KB · 2015</span></li>
+<li data-m="ay-w6x50"><a href="https://axtraxng.com/support/Manuals/AY-W6x50_Installation_and_Programming_Manual_v02_-_240814_-_English.pdf">AY-W6x50 Installation and Programming Manual v02 – 240814</a><span class="meta">PDF · 590 KB · 2015</span></li>
+<li data-m="ay-w6x60"><a href="https://axtraxng.com/support/Manuals/AY-W6x60_Installation_and_Programming_Manual_v04_-_240814_-_English.pdf">AY-W6x60 Installation and Programming Manual v04 – 240814</a><span class="meta">PDF · 600 KB · 2015</span></li>
+<li data-m="ay-x12"><a href="https://axtraxng.com/support/Manuals/AY-x12_Series_Prox_Reader_II_single_page_120509.pdf">AY-x12 Series Prox Reader II single page 120509</a><span class="meta">PDF · 70 KB · 2015</span></li>
+<li data-m="ay-x12c"><a href="https://axtraxng.com/support/Manuals/AY-x12C_manual.pdf">AY-x12C manual</a><span class="meta">PDF · 390 KB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/AY-X12C%20wiring.PNG">AY-X12C wiring</a><span class="meta">PNG · 30 KB · 2018</span></li>
+<li data-m="ay-x14"><a href="https://axtraxng.com/support/Manuals/AY-x14_Instruction_Manual_140506.pdf">AY-x14 Instruction Manual 140506</a><span class="meta">PDF · 180 KB · 2015</span></li>
+<li data-m="ay-x20"><a href="https://axtraxng.com/support/Manuals/AY-x20_Family_Installation_Manual_v03_-_231213_-_English.pdf">AY-x20 Family Installation Manual v03 – 231213</a><span class="meta">PDF · 250 KB · 2015</span></li>
+<li data-m="ay-x25b"><a href="https://axtraxng.com/support/Manuals/AY-x25B_Family_Installation_Manual_v03_-_120814_-_English.pdf">AY-x25B Family Installation Manual v03 – 120814</a><span class="meta">PDF · 240 KB · 2015</span></li>
+<li data-m="ay-x35"><a href="https://axtraxng.com/support/Manuals/AY-x35%20Multi-Smart%E2%84%A2%20Readers%20Installation%20&amp;%20User%20Guide%20V2021_09_06%20(Digital).pdf">AY-x35 Multi-Smart™ Readers Installation &amp; User Guide V2021 09 06</a><span class="meta">PDF · 2.8 MB · 2021</span></li>
+<li data-m="ay-x55"><a href="https://axtraxng.com/support/Manuals/AY-x55_Family_Installation_and_Programming_Manual_v02_-_201013_-_English.pdf">AY-x55 Family Installation and Programming Manual v02 – 201013</a><span class="meta">PDF · 580 KB · 2015</span></li>
+<li data-m="ay-x6255"><a href="https://axtraxng.com/support/Manuals/AY-x6255.pdf">AY-x6255</a><span class="meta">PDF · 260 KB · 2018</span></li>
+<li data-m="ay-x6255"><a href="https://axtraxng.com/support/Manuals/AY-x6255+Installation+&amp;+User+Guide+V2022_04_14+(Digital).pdf">AY-x6255 Installation &amp; User Guide V2022 04 14</a><span class="meta">PDF · 790 KB · 2025</span></li>
+<li data-m="ay-x6255"><a href="https://axtraxng.com/support/Manuals/AY-x6255%20Installation%20and%20User%20Manual%20210716.pdf">AY-x6255 Installation and User Manual 210716</a><span class="meta">PDF · 210 KB · 2016</span></li>
+<li data-m="ay-x6255"><a href="https://axtraxng.com/support/Manuals/AY-x6255%20Installation%20and%20User%20Manual%20v02%20-%20210716%20-%20English.pdf">AY-x6255 Installation and User Manual v02 – 210716</a><span class="meta">PDF · 210 KB · 2016</span></li>
+<li data-m="ay-xr12"><a href="https://axtraxng.com/support/Manuals/AY-xR12_Installation_Manual_300815.pdf">AY-xR12 Installation Manual 300815</a><span class="meta">PDF · 420 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-Z12A_Installation_Manual_v03_-_280114_-_English.pdf">AY-Z12A Installation Manual v03 – 280114</a><span class="meta">PDF · 440 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/BL-D40%20Instruction%20Manual%2007-04%20v2.pdf">BL-D40 Instruction Manual 07-04 v2</a><span class="meta">PDF · 60 KB · 2015</span></li>
+</ul>
+</section>
+<section id="ble" class="grp">
+<h2>Bluetooth readers and mobile apps <span class="n">5</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/Manuals/APP-x411%20Rosslare%20BLE-ID%20App%20-%20Installation%20and%20User%20Manual%20v01%20-%20240418%20-%20English.pdf">APP-x411 Rosslare BLE-ID App – Installation and User Manual v01 – 240418</a><span class="meta">PDF · 230 KB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/APP-x421%20BLE-Admin%20App%20Installation%20and%20User%20Manual%20v02%20-%20220119%20-%20English.pdf">APP-x421 BLE-Admin App Installation and User Manual v02 – 220119</a><span class="meta">PDF · 480 KB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-H6255BT.pdf">AY-H6255BT</a><span class="meta">PDF · 380 KB · 2025</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-H6355BT.pdf">AY-H6355BT</a><span class="meta">PDF · 680 KB · 2025</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/Technical%20Note%20BLE%20Readers%20Password%2024_06_19_v1.pdf">Technical Note BLE Readers Password 24 06 19 v1</a><span class="meta">PDF · 170 KB · 2021</span></li>
+</ul>
+</section>
+<section id="uhf" class="grp">
+<h2>UHF long-range readers <span class="n">11</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/CSN_Select/APP_ID_Converter.zip">APP ID Converter</a><span class="meta">ZIP · 300 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/AY-U920BT/APP_ID_Converter_Setup.zip">APP ID Converter Setup</a><span class="meta">ZIP · 300 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-U900_Installation_and_User_Manual_v03_-_010914_-_English.pdf">AY-U900 Installation and User Manual v03 – 010914</a><span class="meta">PDF · 830 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-U910%20Installation%20and%20User%20Manual%20010916.pdf">AY-U910 Installation and User Manual 010916</a><span class="meta">PDF · 1.3 MB · 2016</span></li>
+<li data-m="ay-u9xxbt"><a href="https://axtraxng.com/support/AY-U920BT/AY-U9xxBT%20Installation%20and%20User%20Manual%20V09082020.pdf">AY-U9xxBT Installation and User Manual V09082020</a><span class="meta">PDF · 600 KB · 2020</span></li>
+<li data-m="ay-u9xxbt"><a href="https://axtraxng.com/support/Manuals/AY-U9xxBT_Intallation_and%20user_guide.pdf">AY-U9xxBT Intallation and user guide</a><span class="meta">PDF · 5.4 MB · 2022</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/DR-U955BT%20User%20Manual%20V09082020.pdf">DR-U955BT User Manual V09082020</a><span class="meta">PDF · 260 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/AY-U920BT/Installation%20of%20AY-U920%20guidance.pdf">Installation of AY-U920 guidance</a><span class="meta">PDF · 610 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/AY-U920BT/Special%20Windshield%20Mounting%20Tips.pdf">Special Windshield Mounting Tips</a><span class="meta">PDF · 160 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/AY-U920BT/Transponder_Mounting_Instructions.pdf">Transponder Mounting Instructions</a><span class="meta">PDF · 70 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/AY-U920BT/UHF%20Credentials%20-%20Datasheet%20v03-200918-%20English%20-%20A4.pdf">UHF Credentials – Datasheet v03-200918</a><span class="meta">PDF · 360 KB · 2018</span></li>
+</ul>
+</section>
+<section id="bio" class="grp">
+<h2>Biometric readers <span class="n">10</span></h2>
+<ul class="docs">
+<li data-m="ay-91x0bt"><a href="https://axtraxng.com/support/Manuals/AY-91x0BT%20User%20Manual%20160419.pdf">AY-91x0BT User Manual 160419</a><span class="meta">PDF · 1.8 MB · 2019</span></li>
+<li data-m="ay-b85x0"><a href="https://axtraxng.com/support/Manuals/AY-B85x0%20User%20Manual%20v00%20-%20031218%20-%20English.pdf">AY-B85x0 User Manual v00 – 031218</a><span class="meta">PDF · 770 KB · 2019</span></li>
+<li data-m="ay-b86x0"><a href="https://axtraxng.com/support/Manuals/AY-B86x0%20User%20Manual%20v00%20-%20031218%20-%20English.pdf">AY-B86x0 User Manual v00 – 031218</a><span class="meta">PDF · 740 KB · 2019</span></li>
+<li data-m="ay-b91x0bt"><a href="https://axtraxng.com/support/Manuals/AY-B91x0BT%20User%20Manual%20V09082020.pdf">AY-B91x0BT User Manual V09082020</a><span class="meta">PDF · 940 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-B9250BT%20User%20Manual%20V09082020.pdf">AY-B9250BT User Manual V09082020</a><span class="meta">PDF · 2.1 MB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AY-B9350%20User%20Manual%2020%2003%202019.pdf">AY-B9350 User Manual 20 03 2019</a><span class="meta">PDF · 6.5 MB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/DR-B8000%20User%20Manual%20v00%20-%20051218%20-%20English.pdf">DR-B8000 User Manual v00 – 051218</a><span class="meta">PDF · 340 KB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/DR-B9000%20Driver.zip">DR-B9000 Driver</a><span class="meta">ZIP · 25 MB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/DR-B9000%20User%20Manual%20160419.pdf">DR-B9000 User Manual 160419</a><span class="meta">PDF · 220 KB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/RosslareBio%208000%20Software%20Manual%20v00%20-%20171218%20-%20English.pdf">RosslareBio 8000 Software Manual v00 – 171218</a><span class="meta">PDF · 3.6 MB · 2019</span></li>
+</ul>
+</section>
+<section id="desktop" class="grp">
+<h2>Desktop readers and enrollment tools <span class="n">13</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/CSN_Select/CCT_v2_1.zip">CCT v2 1</a><span class="meta">ZIP · 4.4 MB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/Utilities/CDM20824_Setup%20(1).zip">CDM20824 Setup</a><span class="meta">ZIP · 1.4 MB · 2026</span></li>
+<li><a href="https://axtraxng.com/support/Utilities/CS-CCT%20Configuration%20Card%20Tool%20for%20the%20DR-6255%20Setup%20V2.0.8.4.zip">CS-CCT Configuration Card Tool for the DR-6255 Setup V2.0.8.4</a><span class="meta">ZIP · 1.1 MB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/CS-CCT%20Configuration%20Card%20Tool%20for%20the%20DR-6255%20Software%20Manual%20v00%20-%20170517%20-%20English.pdf">CS-CCT Configuration Card Tool for the DR-6255 Software Manual v00 – 170517</a><span class="meta">PDF · 620 KB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/CSN_Select/CS-HCT%20Hardware%20Configuration%20Tool.zip">CS-HCT Hardware Configuration Tool</a><span class="meta">ZIP · 1.1 MB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/CS-HCT%20Hardware%20Configuration%20Tool%20for%20the%20DR-6255%20Software%20Manual%20v01%20-%20160517%20-%20English.pdf">CS-HCT Hardware Configuration Tool for the DR-6255 Software Manual v01 – 160517</a><span class="meta">PDF · 190 KB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/CSN_Select/CSN%20vs%20O2S.pdf">CSN vs O2S</a><span class="meta">PDF · 110 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/DR-12C%20User%20Manual%20v01%20-%20220916%20-%20English.pdf">DR-12C User Manual v01 – 220916</a><span class="meta">PDF · 240 KB · 2016</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/DR-6255%20Hardware%20User%20Manual%20v03%20-%20160517%20-%20English.pdf">DR-6255 Hardware User Manual v03 – 160517</a><span class="meta">PDF · 290 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/DR-6255%20User%20Manual%20040816.pdf">DR-6255 User Manual 040816</a><span class="meta">PDF · 280 KB · 2016</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/DR-6280%20User%20Manual%20v02%20-%20220916%20-%20English.pdf">DR-6280 User Manual v02 – 220916</a><span class="meta">PDF · 250 KB · 2016</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/MD-14U%2024U%2062U%20v00%20-%20Installation%20Manual%20020413%20-%20English.pdf">MD-14U 24U 62U v00 – Installation Manual 020413</a><span class="meta">PDF · 200 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/MD-14U/MD14usb.zip">MD14usb</a><span class="meta">ZIP · 2.2 MB · 2024</span></li>
+</ul>
+</section>
+<section id="power" class="grp">
+<h2>Power supplies and locks <span class="n">6</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/Manuals/LK-M_03_06_12-Datasheet-v00-111213-English-A4%20(1).pdf">LK-M 03 06 12-Datasheet-v00-111213</a><span class="meta">PDF · 270 KB · 2022</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/LK-M03_Installation_Manual_280612.pdf">LK-M03 Installation Manual 280612</a><span class="meta">PDF · 680 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/LK-M06L_Installation_Manual_280612.pdf">LK-M06L Installation Manual 280612</a><span class="meta">PDF · 640 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/LK-M12L_Installation_Manual_280612.pdf">LK-M12L Installation Manual 280612</a><span class="meta">PDF · 620 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/PS-C25TB%20Installation%20Manual%20V2020_06_07.pdf">PS-C25TB Installation Manual V2020 06 07</a><span class="meta">PDF · 490 KB · 2021</span></li>
+<li data-m="ps-x25t"><a href="https://axtraxng.com/support/Manuals/PS-x25T_Installation_Manual_v02_-_131113_-_English.pdf">PS-x25T Installation Manual v02 – 131113</a><span class="meta">PDF · 410 KB · 2015</span></li>
+</ul>
+</section>
+<section id="credentials" class="grp">
+<h2>Credentials and catalogs <span class="n">4</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/free/Credentials.pdf">Credentials</a><span class="meta">PDF · 160 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/free/essentials-catalog-2019-letter-screen.pdf">essentials-catalog-2019-letter-screen</a><span class="meta">PDF · 1.0 MB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/No_FC_26bit_card_format.pdf">No FC 26bit card format</a><span class="meta">PDF · 130 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/free/RSP_Access_Control_Catalog.pdf">RSP Access Control Catalog</a><span class="meta">PDF · 5.8 MB · 2017</span></li>
+</ul>
+</section>
+<section id="axtraxpro" class="grp">
+<h2>AxTraxPro documentation <span class="n">21</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/AxtraxPro_28_0_5_2.zip">AxtraxPro 28 0 5 2</a><span class="meta">ZIP · 681 MB · 2025</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AxTraxPro%20Desktop%C2%A0Client%20V28.0.2.X%20User%20Guide%20V2023_10_11.pdf">AxTraxPro Desktop Client V28.0.2.X User Guide V2023 10 11</a><span class="meta">PDF · 6.7 MB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/AxtraxPro%20HWID.pdf">AxtraxPro HWID</a><span class="meta">PDF · 80 KB · 2025</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Technical%20notes%20and%20guides/AxTraxPro+IDEMIA+Biometric+On+Card+Integration+Guide+V2024_04_01.pdf">AxTraxPro IDEMIA Biometric On Card Integration Guide V2024 04 01</a><span class="meta">PDF · 580 KB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Brochures/AxTraxPro%20integration%20for%20Milestone%20XProtect%20VMS/AxTraxPro%20Integration%20for%20Milestone%20brochure-V003.pdf">AxTraxPro Integration for Milestone brochure-V003</a><span class="meta">PDF · 660 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Technical%20notes%20and%20guides/AxTraxPro%20integration%20for%20Milestone%20XProtect%20VMS/AxTraxPro%20Integration%20for%20Milestone%20XProtect%20VMS%20User%20Guide%20V2023_10_11.pdf">AxTraxPro Integration for Milestone XProtect VMS User Guide V2023 10 11</a><span class="meta">PDF · 1.1 MB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Technical%20notes%20and%20guides/AxTraxPro+KONE+Elevator+Control+Integration+Guide+V2024_02_06.pdf">AxTraxPro KONE Elevator Control Integration Guide V2024 02 06</a><span class="meta">PDF · 4.6 MB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Pricing%20model/AxTraxPro_Licenses.pdf">AxTraxPro Licenses</a><span class="meta">PDF · 110 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Pricing%20model/AxTraxPro_Licensing_Packages.pdf">AxTraxPro Licensing Packages</a><span class="meta">PDF · 150 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/AxtraxPro_Mobile.zip">AxtraxPro Mobile</a><span class="meta">ZIP · 5.0 MB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Release%20notes/AxTraxPro%20v28.0.5.0%20Release%20Notes%202024-12-26.pdf">AxTraxPro v28.0.5.0 Release Notes 2024-12-26</a><span class="meta">PDF · 230 KB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Release%20notes/AxTraxPro%20v28.0.5.2%20Release%20Notes%202024-04-27.pdf">AxTraxPro v28.0.5.2 Release Notes 2024-04-27</a><span class="meta">PDF · 220 KB · 2025</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Datasheet/AxTraxPro%20V28.0.5.x%20Datasheet%202024-12-23.pdf">AxTraxPro V28.0.5.x Datasheet 2024-12-23</a><span class="meta">PDF · 200 KB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/AxTraxPro%20Web%20Client%20V28.0.2.X%20User%20Guide%20V2023_10_08.pdf">AxTraxPro Web Client V28.0.2.X User Guide V2023 10 08</a><span class="meta">PDF · 4.8 MB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Brochures/AxTraxPro/AxTraxPro-brochure-006.pdf">AxTraxPro-brochure-006</a><span class="meta">PDF · 1.1 MB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Brochures/AxTraxPro-brochure-upd-V010.pdf">AxTraxPro-brochure-upd-V010</a><span class="meta">PDF · 1.1 MB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Brochures/AxTraxPro%20Development%20tools/Development-tools-brochure-V003.pdf">Development-tools-brochure-V003</a><span class="meta">PDF · 420 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Technical%20notes%20and%20guides/Hikvision+MinMoe+Setup+Guide+V2023_09_28.pdf">Hikvision MinMoe Setup Guide V2023 09 28</a><span class="meta">PDF · 1.3 MB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Brochures/AxTraxPro%20integration%20Hikvision%20MinMoe%20biometric%20terminals/Integration%20with%20Hikvision%20Face%20Recognition%20Terminals%20V2022_01_03.pdf">Integration with Hikvision Face Recognition Terminals V2022 01 03</a><span class="meta">PDF · 730 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Rosslare_AxTraxPRO_HWID_Utility.zip">Rosslare AxTraxPRO HWID Utility</a><span class="meta">ZIP · 180 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Technical%20notes%20and%20guides/Technical%20notes/Technical%20Note%20Rosslare%20OSDP%20Support%20Commands%20V2022_04_06.pdf">Technical Note Rosslare OSDP Support Commands V2022 04 06</a><span class="meta">PDF · 4.4 MB · 2023</span></li>
+</ul>
+</section>
+<section id="utilities" class="grp">
+<h2>Software, utilities and drivers <span class="n">6</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/Network_Config_Tool/EG-SR-7100A.zip">EG-SR-7100A</a><span class="meta">ZIP · 3.4 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Digitool/GS-01_DigiTool_S-W.zip">GS-01 DigiTool S-W</a><span class="meta">ZIP · 24 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/Network_Config_Tool/netconfig.zip">netconfig</a><span class="meta">ZIP · 1.8 MB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/QueryExPlus.zip">QueryExPlus</a><span class="meta">ZIP · 70 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/Utilities/Wiegand%20Monitor%20Setup%20V2.2.2.zip">Wiegand Monitor Setup V2.2.2</a><span class="meta">ZIP · 1.1 MB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/Network_Config_Tool/wizconfig-V1_5.zip">wizconfig-V1 5</a><span class="meta">ZIP · 16 MB · 2023</span></li>
+</ul>
+</section>
+<section id="prereq" class="grp">
+<h2>Windows and SQL prerequisites <span class="n">4</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/free/firewall.zip">firewall</a><span class="meta">ZIP · 220 KB · 2017</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/SQL2019.zip">SQL2019</a><span class="meta">ZIP · 267 MB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Start%20Services.pdf">Start Services</a><span class="meta">PDF · 270 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/vcredist_x86.zip">vcredist x86</a><span class="meta">ZIP · 4.2 MB · 2023</span></li>
+</ul>
+</section>
+<section id="notes" class="grp">
+<h2>Technical notes and bulletins <span class="n">3</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/tech_note%20reset%20pw.pdf">tech note reset pw</a><span class="meta">PDF · 140 KB · 2021</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/Technical%20Note%20FW%20Update%20with%20RS%E2%80%91485%20V2022_03_23.pdf">Technical Note FW Update with RS‑485 V2022 03 23</a><span class="meta">PDF · 650 KB · 2022</span></li>
+<li><a href="https://axtraxng.com/support/Manuals/Technical%20Note%20Update%20Readers%20FW%20RS-485.pdf">Technical Note Update Readers FW RS-485</a><span class="meta">PDF · 150 KB · 2018</span></li>
+</ul>
+</section>
+<section id="certs" class="grp">
+<h2>Certifications and warranty <span class="n">15</span></h2>
+<ul class="docs">
+<li><a href="https://axtraxng.com/support/ULCertificates/AC-115%20UL%20CoC.pdf">AC-115 UL CoC</a><span class="meta">PDF · 240 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/ULCertificates/AC-215U%20UL%20CoC.pdf">AC-215U UL CoC</a><span class="meta">PDF · 240 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/ULCertificates/AC-225U%20UL%20CoC.pdf">AC-225U UL CoC</a><span class="meta">PDF · 240 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/ULCertificates/Access%20Control%20System%20Units%20_%20UL%20Product%20iQ.pdf">Access Control System Units UL Product iQ</a><span class="meta">PDF · 150 KB · 2023</span></li>
+<li data-m="ayc-x54"><a href="https://axtraxng.com/support/ULCertificates/AYC-x54-64%20UL%20CoC.pdf">AYC-x54-64 UL CoC</a><span class="meta">PDF · 240 KB · 2015</span></li>
+<li data-m="ayc-x60"><a href="https://axtraxng.com/support/ULCertificates/AYC-x60%20UL%20CoC.pdf">AYC-x60 UL CoC</a><span class="meta">PDF · 600 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/ULCertificates/AYx10_12_20x%20CoC.pdf">AYx10 12 20x CoC</a><span class="meta">PDF · 830 KB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/ULCertificates/EX-06%20EX-07%20UL%20CoC.pdf">EX-06 EX-07 UL CoC</a><span class="meta">PDF · 240 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/ULCertificates/LK-M03-06-12%20-%20UL%20Product%20Spec.pdf">LK-M03-06-12 – UL Product Spec</a><span class="meta">PDF · 100 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/Product_Warranty.pdf">Product Warranty</a><span class="meta">PDF · 540 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/ULCertificates/Product%20Warranty%20-%20110215.pdf">Product Warranty – 110215</a><span class="meta">PDF · 270 KB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/ULCertificates/PS-C25TU%20UL%20CoC.pdf">PS-C25TU UL CoC</a><span class="meta">PDF · 240 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Single-Product-Warranty2-May2019.pdf">Single-Product-Warranty2-May2019</a><span class="meta">PDF · 540 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/ULCertificates/UL%20CoC%20explanation.pdf">UL CoC explanation</a><span class="meta">PDF · 90 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/support/ULCertificates/UL-294_All_Panels.pdf">UL-294 All Panels</a><span class="meta">PDF · 120 KB · 2021</span></li>
+</ul>
+</section>
+<section id="axtraxng" class="grp legacy">
+<h2>AxTraxNG (legacy software, existing sites only) <span class="n">42</span></h2>
+<p class="gnote">AxTraxNG is end of life and not offered for new installs. These files are for existing sites only. Software availability ends 12/31/2026 · Support ends 12/31/2027.</p><ul class="docs">
+<li><a href="https://axtraxng.com/support/AXTRAXNG/Patches/AC-825_Access_denied_patch_20.zip">AC-825 Access denied patch 20</a><span class="meta">ZIP · 510 KB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/Patches/Access%20denied%20patch.zip">Access denied patch</a><span class="meta">ZIP · 510 KB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/documentation/Axtrax_gmail.pdf">Axtrax gmail</a><span class="meta">PDF · 80 KB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/AxtraxNG_27_7_1_20.zip">AxtraxNG 27 7 1 20</a><span class="meta">ZIP · 656 MB · 2025</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/AxTraxNG%20client%20fails%20to%20capture%20a%20user%20image%20using%20webcam.pdf">AxTraxNG client fails to capture a user image using webcam</a><span class="meta">PDF · 280 KB · 2021</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/AxtraxNG_HIDPI_display.pdf">AxtraxNG HIDPI display</a><span class="meta">PDF · 130 KB · 2021</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/AxtraxNG%20HWID.pdf">AxtraxNG HWID</a><span class="meta">PDF · 80 KB · 2025</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/documentation/AxTraxNG_Server_Licensing_Update_260716.pdf">AxTraxNG Server Licensing Update 260716</a><span class="meta">PDF · 110 KB · 2018</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/documentation/AxTraxNG%20V27.7.1.20%20Release%20Notes%20V2023_09_28.pdf">AxTraxNG V27.7.1.20 Release Notes V2023 09 28</a><span class="meta">PDF · 510 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/documentation/AxTraxNG%20V27.7.x.x%20User%20Guide%20V2021_01_10.pdf">AxTraxNG V27.7.x.x User Guide V2021 01 10</a><span class="meta">PDF · 5.0 MB · 2022</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/Patches/AxtraxService_27_7_1_9_updt.zip">AxtraxService 27 7 1 9 updt</a><span class="meta">ZIP · 110 KB · 2021</span></li>
+<li><a href="https://axtraxng.com/free/firmware.pdf">firmware</a><span class="meta">PDF · 170 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/How%20To%20Activate%20AxTraxNG%20License.pdf">How To Activate AxTraxNG License</a><span class="meta">PDF · 280 KB · 2022</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/How%20to%20set%20up%20Email%20Notification%20on%20AxTraxNG.pdf">How to set up Email Notification on AxTraxNG</a><span class="meta">PDF · 350 KB · 2022</span></li>
+<li><a href="https://axtraxng.com/free/Installing_ACLinks.pdf">Installing ACLinks</a><span class="meta">PDF · 1.3 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/free/Installing_Antipassback-Parking.pdf">Installing Antipassback-Parking</a><span class="meta">PDF · 1.2 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/free/Installing_Axtrax_Program_Setup.pdf">Installing Axtrax Program Setup</a><span class="meta">PDF · 1.2 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/free/Installing_AxtraxNG_27.pdf">Installing AxtraxNG 27</a><span class="meta">PDF · 450 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/documentation/Installing_AxtraxNG_27_7_1_2X.pdf">Installing AxtraxNG 27 7 1 2X</a><span class="meta">PDF · 810 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/free/Installing_Backup-restore.pdf">Installing Backup-restore</a><span class="meta">PDF · 790 KB · 2015</span></li>
+<li><a href="https://axtraxng.com/free/Installing_Create_Networks.pdf">Installing Create Networks</a><span class="meta">PDF · 2.4 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/free/Installing_Manage_Users.pdf">Installing Manage Users</a><span class="meta">PDF · 1.9 MB · 2025</span></li>
+<li><a href="https://axtraxng.com/free/Installing_Remote_Client.pdf">Installing Remote Client</a><span class="meta">PDF · 1.5 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/free/Installing_Remote_Client_26.pdf">Installing Remote Client 26</a><span class="meta">PDF · 1.6 MB · 2015</span></li>
+<li><a href="https://axtraxng.com/free/Installing_Remote_Client_27.pdf">Installing Remote Client 27</a><span class="meta">PDF · 1.0 MB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/Patches/Keypad_patch_27_7_1_19.zip">Keypad patch 27 7 1 19</a><span class="meta">ZIP · 520 KB · 2024</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/documentation/Move_AxTraxNG.pdf">Move AxTraxNG</a><span class="meta">PDF · 610 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/documentation/NDAA%20Compliance%20and%20AxTraxPro%20Integration.pdf">NDAA Compliance and AxTraxPro Integration</a><span class="meta">PDF · 100 KB · 2025</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/Patches/Patch_Files_27_5_7_16.zip">Patch Files 27 5 7 16</a><span class="meta">ZIP · 900 KB · 2019</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/Patches/Patched_Client_19_photo.zip">Patched Client 19 photo</a><span class="meta">ZIP · 1.7 MB · 2022</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/Rosslare_AxtraxNG_HWID_Utility.zip">Rosslare AxtraxNG HWID Utility</a><span class="meta">ZIP · 180 KB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/documentation/Start%20Services.pdf">Start Services</a><span class="meta">PDF · 190 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/Tech%20Note%20AC-825IP%20bootloader%20version%202.0%20support%20for%20AxTraxNG%20version%2027.5.7.16.pdf">Tech Note AC-825IP bootloader version 2.0 support for AxTraxNG version 27.5.7.16</a><span class="meta">PDF · 890 KB · 2021</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/Tech%20Note-%20AxTraxNG%20Server%20Licensing%20Update.pdf">Tech Note- AxTraxNG Server Licensing Update</a><span class="meta">PDF · 110 KB · 2021</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/Technical%20Bulletin%20-%20AxTraxNG%20to%20NVR%20Integration%20V1.3%2022%20Jan%202019%20-%20North%20America%20-%20General.pdf">Technical Bulletin – AxTraxNG to NVR Integration V1.3 22 Jan 2019 – North America – General</a><span class="meta">PDF · 3.2 MB · 2021</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/Technical%20Note%20AxTraxNG%20Log%20File%20Size.pdf">Technical Note AxTraxNG Log File Size</a><span class="meta">PDF · 190 KB · 2021</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/Technical%20Note%20AxTraxNG%20Server%20Licensing%20Update%20260716.pdf">Technical Note AxTraxNG Server Licensing Update 260716</a><span class="meta">PDF · 110 KB · 2021</span></li>
+<li><a href="https://axtraxng.com/support/tech_support/Tech_Support_Bulletins/Technical%20Note%20AxTraxNG%20Setting%20Network%20Adapter%20Priority.pdf">Technical Note AxTraxNG Setting Network Adapter Priority</a><span class="meta">PDF · 290 KB · 2021</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Technical%20notes%20and%20guides/Technical%20notes/Technical%20Note%20Rolling%20Back%20from%20AxTraxPro%E2%84%A2%20to%20AxTraxNG%E2%84%A2%20V2022_03_20.pdf">Technical Note Rolling Back from AxTraxPro™ to AxTraxNG™ V2022 03 20</a><span class="meta">PDF · 1.5 MB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/documentation/Update%20Firmware.pdf">Update Firmware</a><span class="meta">PDF · 170 KB · 2020</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXPRO/Documentation/Technical%20notes%20and%20guides/Technical%20notes/Upgrade%20Guide%20from%20AxTraxNG%E2%84%A2%20to%20AxTraxPro%E2%84%A2%20V2022_03_20.pdf">Upgrade Guide from AxTraxNG™ to AxTraxPro™ V2022 03 20</a><span class="meta">PDF · 1.3 MB · 2023</span></li>
+<li><a href="https://axtraxng.com/support/AXTRAXNG/Patches/v27.7.1.18_patch.zip">v27.7.1.18 patch</a><span class="meta">ZIP · 3.5 MB · 2022</span></li>
+</ul>
+</section>
+</main>
+<footer style="border-top:1px solid #DCE2EA;background:#fff">
+<div class="wrap" style="padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:#4A5568">
+<span>QXR Security · Qumulex and Rosslare</span>
+<div style="display:flex;flex-wrap:wrap;gap:20px"><a href="index.html">Support Hub</a><a href="rosslare.html">Rosslare support</a><a href="qumulex.html">Qumulex support</a></div>
+</div>
+</footer>
+<script>
+(function(){
+var f=document.getElementById('lib-filter'),cnt=document.getElementById('lib-count'),none=document.getElementById('lib-none'),total=237;
+var lis=[].slice.call(document.querySelectorAll('.docs li')),grps=[].slice.call(document.querySelectorAll('.grp')),chips=[].slice.call(document.querySelectorAll('.chip'));
+function esc(p){return p.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+lis.forEach(function(li){li._m=(li.getAttribute('data-m')||'').split(' ').filter(Boolean).map(function(p){return new RegExp('^'+esc(p).replace(/x/g,'[a-z0-9]{1,2}'));});li._q=li.textContent.toLowerCase()+' '+li.querySelector('a').getAttribute('href').toLowerCase();var a=li.querySelector('a');a.target='_blank';a.rel='noopener';});
+f.addEventListener('input',function(){
+ var toks=f.value.toLowerCase().split(/\s+/).filter(Boolean),shown=0;
+ lis.forEach(function(li){var ok=toks.every(function(t){return li._q.indexOf(t)>=0||li._m.some(function(r){return r.test(t);});});li.classList.toggle('hidden',!ok);if(ok)shown++;});
+ grps.forEach(function(g,i){var n=g.querySelectorAll('li:not(.hidden)').length;g.classList.toggle('hidden',!n);chips[i].classList.toggle('hidden',!n);chips[i].querySelector('span').textContent=n;});
+ cnt.textContent=toks.length?shown+' of '+total+' documents':total+' documents';none.classList.toggle('hidden',shown>0);
+});
+})();
+</script>
+</body>
+</html>
